@@ -1,0 +1,54 @@
+name: Validate
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate repository
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Rewrite SSH submodule URLs to HTTPS for CI
+        run: git config --global url."https://github.com/".insteadOf "git@github.com:"
+
+      - name: Initialize submodules
+        run: |
+          git submodule sync --recursive
+          git submodule update --init --recursive
+
+      - name: Validate repository registry
+        run: ./scripts/validate-registry.sh
+
+      - name: Check Bash syntax
+        run: bash -n scripts/*.sh scripts/lib/*.sh installation/*.sh
+
+      - name: Run ShellCheck
+        run: |
+          if ! command -v shellcheck >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y shellcheck
+          fi
+          shellcheck scripts/*.sh scripts/lib/*.sh installation/*.sh
+
+      - name: Lint Markdown
+        run: |
+          npx --yes markdownlint-cli2@0.17.2 \
+            "*.md" \
+            "docs/*.md" \
+            "packages/*.md" \
+            "system/*.md" \
+            "installation/*.md" \
+            "development/*.md" \
+            "automation/*.md" \
+            "resources/*.md" \
+            ".github/**/*.md"

@@ -1,0 +1,28 @@
+[submodule "system/desktop/hypr"]
+	path = system/desktop/hypr
+	url = git@github.com:eduaugusto42/hypr.git
+	branch = main
+[submodule "system/desktop/kitty"]
+	path = system/desktop/kitty
+	url = git@github.com:eduaugusto42/kitty.git
+	branch = main
+[submodule "system/desktop/noctalia"]
+	path = system/desktop/noctalia
+	url = git@github.com:eduaugusto42/noctalia.git
+	branch = main
+[submodule "system/desktop/btop"]
+	path = system/desktop/btop
+	url = git@github.com:eduaugusto42/btop.git
+	branch = main
+[submodule "system/desktop/fastfetch"]
+	path = system/desktop/fastfetch
+	url = git@github.com:eduaugusto42/fastfetch.git
+	branch = main
+[submodule "system/shell/zsh-config"]
+	path = system/shell/zsh-config
+	url = git@github.com:eduaugusto42/zsh-config.git
+	branch = main
+[submodule "development/nvim"]
+	path = development/nvim
+	url = git@github.com:eduaugusto42/nvim.git
+	branch = main

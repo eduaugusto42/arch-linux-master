@@ -1,0 +1,5 @@
+brave-bin
+obs-studio-browser
+protonplus
+yay
+yay-debug

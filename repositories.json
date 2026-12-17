@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "description": "Registry of Arch Linux projects integrated as Git submodules in arch-linux-master.",
+  "repositories": [
+    {
+      "name": "hypr",
+      "url": "git@github.com:eduaugusto42/hypr.git",
+      "localDirectory": "system/desktop/hypr",
+      "deployTarget": "~/.config/hypr",
+      "category": "desktop",
+      "description": "Personal Hyprland configuration for Arch Linux",
+      "defaultBranch": "main",
+      "integrationMethod": "git-submodule",
+      "status": "active"
+    },
+    {
+      "name": "kitty",
+      "url": "git@github.com:eduaugusto42/kitty.git",
+      "localDirectory": "system/desktop/kitty",
+      "deployTarget": "~/.config/kitty",
+      "category": "desktop",
+      "description": "Kitty terminal configuration using the Noctalia wallpaper palette",
+      "defaultBranch": "main",
+      "integrationMethod": "git-submodule",
+      "status": "active"
+    },
+    {
+      "name": "noctalia",
+      "url": "git@github.com:eduaugusto42/noctalia.git",
+      "localDirectory": "system/desktop/noctalia",
+      "deployTarget": "~/.config/noctalia",
+      "category": "theming",
+      "description": "Noctalia theme templates, hooks, and portable settings with wallpaper-driven colors",
+      "defaultBranch": "main",
+      "integrationMethod": "git-submodule",
+      "status": "active"
+    },
+    {
+      "name": "btop",
+      "url": "git@github.com:eduaugusto42/btop.git",
+      "localDirectory": "system/desktop/btop",
+      "deployTarget": "~/.config/btop",
+      "category": "desktop",
+      "description": "btop configuration and Noctalia-generated theme",
+      "defaultBranch": "main",
+      "integrationMethod": "git-submodule",
+      "status": "active"
+    },
+    {
+      "name": "fastfetch",
+      "url": "git@github.com:eduaugusto42/fastfetch.git",
+      "localDirectory": "system/desktop/fastfetch",
+      "deployTarget": "~/.config/fastfetch",
+      "category": "desktop",
+      "description": "Fastfetch configuration generated from the Noctalia template",
+      "defaultBranch": "main",
+      "integrationMethod": "git-submodule",
+      "status": "active"
+    },
+    {
+      "name": "zsh-config",
+      "url": "git@github.com:eduaugusto42/zsh-config.git",
+      "localDirectory": "system/shell/zsh-config",
+      "deployTarget": "~",
+      "category": "shell",
+      "description": "Portable Zsh configuration, Bash fallback files, and local bin environment helpers",
+      "defaultBranch": "main",
+      "integrationMethod": "git-submodule",
+      "status": "active"
+    },
+    {
+      "name": "nvim",
+      "url": "git@github.com:eduaugusto42/nvim.git",
+      "localDirectory": "development/nvim",
+      "deployTarget": "~/.config/nvim",
+      "category": "development",
+      "description": "Lazy.nvim configuration integrated with the Noctalia-generated base16 palette",
+      "defaultBranch": "main",
+      "integrationMethod": "git-submodule",
+      "status": "active"
+    }
+  ]
+}
